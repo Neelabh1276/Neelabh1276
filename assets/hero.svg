@@ -1,82 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
   <defs>
-    <linearGradient id="hero-bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+    <style><![CDATA[
+      @keyframes auroraLeft {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.72; }
+        50% { transform: translate(36px, 14px) scale(1.1); opacity: 0.98; }
+      }
+      @keyframes auroraRight {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.68; }
+        50% { transform: translate(-34px, -12px) scale(1.12); opacity: 0.95; }
+      }
+      @keyframes topBeam {
+        0% { transform: translateX(-420px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(1220px); opacity: 0; }
+      }
+      @keyframes statusPulse {
+        0%, 100% { transform: scale(1); opacity: 0.95; }
+        50% { transform: scale(1.22); opacity: 1; }
+      }
+      @keyframes statusHalo {
+        0% { transform: scale(1); opacity: 0.65; }
+        70%, 100% { transform: scale(2.4); opacity: 0; }
+      }
+      .aurora-l { animation: auroraLeft 9s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .aurora-r { animation: auroraRight 11s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .beam { animation: topBeam 6.5s ease-in-out infinite; }
+      .dot-core { animation: statusPulse 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .dot-halo { animation: statusHalo 2.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    ]]></style>
+
+    <linearGradient id="canvas" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="50%" stop-color="#111722"/>
       <stop offset="100%" stop-color="#0D1117"/>
     </linearGradient>
 
-    <linearGradient id="hero-glass" x1="12" y1="12" x2="1188" y2="228" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#161B22" stop-opacity="0.92"/>
-      <stop offset="50%" stop-color="#121822" stop-opacity="0.84"/>
-      <stop offset="100%" stop-color="#161B22" stop-opacity="0.92"/>
+    <linearGradient id="glass-card" x1="600" y1="4" x2="600" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.96"/>
     </linearGradient>
 
-    <radialGradient id="hero-light" cx="50%" cy="18%" r="65%" fx="50%" fy="18%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
-      <stop offset="45%" stop-color="#58A6FF" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="hero-light-side" cx="85%" cy="80%" r="40%">
-      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    <radialGradient id="glow-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
     </radialGradient>
 
-    <linearGradient id="top-specular" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    <linearGradient id="card-border" x1="0" y1="4" x2="1200" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#30363D" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.35"/>
     </linearGradient>
 
-    <linearGradient id="divider-line" x1="420" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="spec-base" x1="80" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer-beam" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E0F2FE" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="divider-aurora" x1="390" y1="0" x2="810" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="65%" stop-color="#A78BFA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
     </linearGradient>
 
     <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="0.9" fill="#8B949E" fill-opacity="0.22"/>
+      <circle cx="12" cy="12" r="0.9" fill="#94A3B8" fill-opacity="0.22"/>
     </pattern>
 
     <radialGradient id="dot-fade" cx="50%" cy="50%" r="58%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
-      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.38"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <mask id="dot-mask">
-      <rect x="0" y="0" width="1200" height="240" fill="url(#dot-fade)"/>
+      <rect x="0" y="0" width="1200" height="260" fill="url(#dot-fade)"/>
     </mask>
 
     <clipPath id="hero-clip">
-      <rect x="4" y="4" width="1192" height="232" rx="16"/>
+      <rect x="4" y="4" width="1192" height="252" rx="16"/>
     </clipPath>
   </defs>
 
-  <rect width="1200" height="240" rx="18" fill="url(#hero-bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#canvas)"/>
 
   <g clip-path="url(#hero-clip)">
-    <rect x="4" y="4" width="1192" height="232" fill="url(#hero-glass)"/>
-    <rect x="4" y="4" width="1192" height="232" fill="url(#dot-grid)" mask="url(#dot-mask)"/>
-    <rect x="4" y="4" width="1192" height="232" fill="url(#hero-light)"/>
-    <rect x="4" y="4" width="1192" height="232" fill="url(#hero-light-side)"/>
+    <rect x="4" y="4" width="1192" height="252" fill="url(#glass-card)"/>
+    <rect x="4" y="4" width="1192" height="252" fill="url(#dot-grid)" mask="url(#dot-mask)"/>
 
-    <!-- Subtle architectural horizon arcs -->
-    <circle cx="600" cy="390" r="340" stroke="#58A6FF" stroke-opacity="0.06" stroke-width="1"/>
-    <circle cx="600" cy="390" r="460" stroke="#30363D" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Slow-breathing dual-tone aurora mesh glows -->
+    <ellipse class="aurora-l" cx="420" cy="105" rx="340" ry="135" fill="url(#glow-cyan)"/>
+    <ellipse class="aurora-r" cx="780" cy="145" rx="350" ry="140" fill="url(#glow-violet)"/>
 
-    <!-- Top 1px specular edge highlight -->
-    <line x1="80" y1="5" x2="1120" y2="5" stroke="url(#top-specular)" stroke-width="1"/>
+    <!-- Subtle architectural curves -->
+    <circle cx="600" cy="430" r="360" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="1"/>
+    <circle cx="600" cy="430" r="475" stroke="#818CF8" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- Top 1px specular border + animated light-beam shimmer -->
+    <line x1="60" y1="5" x2="1140" y2="5" stroke="url(#spec-base)" stroke-width="1"/>
+    <rect class="beam" x="0" y="4" width="320" height="2" fill="url(#shimmer-beam)"/>
   </g>
 
-  <rect x="4" y="4" width="1192" height="232" rx="16" stroke="#30363D" stroke-width="1"/>
+  <rect x="4" y="4" width="1192" height="252" rx="16" stroke="url(#card-border)" stroke-width="1"/>
 
-  <!-- Typographic Hierarchy -->
-  <text x="600" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.1" fill="#F0F6FC">Neelabh Bhowmick</text>
+  <!-- Hero Typography -->
+  <text x="600" y="96" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2" fill="#F8FAFC">Neelabh Bhowmick</text>
 
-  <text x="600" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0.2" fill="#58A6FF">Student Developer  ·  Frontend UI/UX &amp; Full-Stack Web</text>
+  <text x="600" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="500" letter-spacing="0.2" fill="#38BDF8">Student Developer  ·  Frontend UI/UX &amp; Full-Stack Web</text>
 
-  <rect x="420" y="144" width="360" height="1" fill="url(#divider-line)"/>
+  <rect x="390" y="154" width="420" height="1.2" fill="url(#divider-aurora)"/>
 
-  <text x="600" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#8B949E">Kolkata, West Bengal  ·  Building dark-mode interfaces, full-stack web apps &amp; AI-assisted workflows</text>
+  <!-- Live pulsing status dot + location/detail line -->
+  <g transform="translate(278, 187)">
+    <circle class="dot-halo" cx="0" cy="-4" r="4.5" fill="#34D399"/>
+    <circle class="dot-core" cx="0" cy="-4" r="3.6" fill="#34D399"/>
+    <text x="14" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#CBD5E1">Kolkata, West Bengal  ·  Building dark-mode interfaces, full-stack web apps &amp; AI-assisted workflows</text>
+  </g>
 </svg>

@@ -5,11 +5,11 @@
 <br />
 
 <a href="mailto:neelabhbhowmick1209@gmail.com">
-  <img src="./assets/btn-email.svg" alt="Email Neelabh Bhowmick" height="36" />
+  <img src="./assets/btn-email.svg" alt="Email Neelabh Bhowmick" height="38" />
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/Neelabh1276">
-  <img src="./assets/btn-github.svg" alt="GitHub Profile" height="36" />
+  <img src="./assets/btn-github.svg" alt="GitHub Profile" height="38" />
 </a>
 
 <br /><br />
@@ -62,3 +62,16 @@
 <div align="center">
   <img src="./assets/stack-bento.svg" alt="Authentic Stack & AI Workflow Bento" width="100%" />
 </div>
+
+<br />
+
+<details>
+<summary><strong>⚡ Explore My AI-Assisted Engineering Workflow</strong></summary>
+
+<br />
+
+- **Antigravity — Agentic Orchestration & Shipping:** Direct multi-step repository scaffolding, database schema alignment, SVG visual craftsmanship, and end-to-end verification across full-stack workspaces.
+- **Claude — Rapid Prototyping & Interactive Logic:** Co-design standalone browser experiences (such as *HTML Kart Game* in Three.js), refine clean HTML/CSS/JS micro-interactions, and iterate quickly on edge-case debugging.
+- **Gemini — UI Architecture & Full-Stack Iteration:** Structure dark-mode styling systems, accelerate ASP.NET/C# and JSP page workflows, and polish responsive layouts before final integration.
+
+</details>
