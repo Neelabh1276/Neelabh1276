@@ -1,18 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="156" height="38" viewBox="0 0 156 38" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="40" viewBox="0 0 164 40" fill="none">
   <defs>
-    <linearGradient id="pill-bg" x1="78" y1="1" x2="78" y2="37" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pill-bg" x1="82" y1="1" x2="82" y2="39" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#1E293B"/>
       <stop offset="100%" stop-color="#0F172A"/>
     </linearGradient>
-    <linearGradient id="pill-border" x1="0" y1="0" x2="156" y2="38" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.55"/>
+    <linearGradient id="pill-border" x1="0" y1="0" x2="164" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.58"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="0.75" width="154.5" height="36.5" rx="18.25" fill="url(#pill-bg)" stroke="url(#pill-border)" stroke-width="1"/>
-  <line x1="22" y1="1.6" x2="134" y2="1.6" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
-  <!-- Crisp Mail Icon -->
-  <rect x="22" y="12" width="16" height="13" rx="2.5" stroke="#38BDF8" stroke-width="1.5"/>
-  <path d="M23 13.5L30 19L37 13.5" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="48" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F8FAFC">Email Me</text>
+  <rect x="0.75" y="0.75" width="162.5" height="38.5" rx="19.25" fill="url(#pill-bg)" stroke="url(#pill-border)" stroke-width="1"/>
+  <line x1="22" y1="1.6" x2="142" y2="1.6" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+  <rect x="24" y="13" width="17" height="14" rx="2.5" stroke="#38BDF8" stroke-width="1.5"/>
+  <path d="M25 14.5L32.5 20.5L40 14.5" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="51" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Email Me</text>
 </svg>
