@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220" fill="none">
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="600" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <radialGradient id="glow-screen" cx="76%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cinema-arc" x1="364" y1="42" x2="552" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0.15"/>
+    </linearGradient>
+    <clipPath id="clip-card">
+      <rect x="4" y="4" width="592" height="212" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-card)">
+    <rect x="4" y="4" width="592" height="212" fill="url(#card-bg)"/>
+    <rect x="4" y="4" width="592" height="212" fill="url(#glow-screen)"/>
+    <line x1="28" y1="5" x2="572" y2="5" stroke="#58A6FF" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+  <rect x="4" y="4" width="592" height="212" rx="14" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- Left Content Column -->
+  <rect x="24" y="22" width="142" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <circle cx="35" cy="32" r="3" fill="#38BDF8"/>
+  <text x="44" y="35.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9" font-weight="600" letter-spacing="0.8" fill="#8B949E">LOCAL / ACADEMIC BUILD</text>
+
+  <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">PVR Cinema Booking</text>
+  <text x="24" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#58A6FF">Seat Selection &amp; Ticketing Clone</text>
+
+  <text x="24" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Interactive Auditorium Seat Matrix</text>
+  <text x="24" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Showtimes, Pricing Tiers &amp; E-Tickets</text>
+
+  <!-- Tech Tag Pills -->
+  <rect x="24" y="168" width="124" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <text x="86" y="183.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C9D1D9">ASP.NET Web Forms</text>
+
+  <rect x="156" y="168" width="42" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <text x="177" y="183.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#38BDF8">C#</text>
+
+  <rect x="206" y="168" width="76" height="24" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <text x="244" y="183.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#C9D1D9">SQL Server</text>
+
+  <!-- Right UI Wireframe: Cinema Seat Map -->
+  <g transform="translate(342, 24)">
+    <rect x="0" y="0" width="232" height="172" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+
+    <!-- Curved cinema screen -->
+    <path d="M 32 30 Q 116 14 200 30" stroke="url(#cinema-arc)" stroke-width="3" stroke-linecap="round"/>
+    <text x="116" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.5" font-weight="600" letter-spacing="1.6" fill="#58A6FF" fill-opacity="0.75">SCREEN</text>
+
+    <!-- Seat Grid Rows -->
+    <!-- Row 1 -->
+    <rect x="34" y="50" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="56" y="50" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="78" y="50" width="16" height="13" rx="3" fill="#30363D"/>
+    <rect x="108" y="50" width="16" height="13" rx="3" fill="#30363D"/>
+    <rect x="130" y="50" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="152" y="50" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="174" y="50" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+
+    <!-- Row 2 (Selected seats highlighted) -->
+    <rect x="34" y="70" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="56" y="70" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="78" y="70" width="16" height="13" rx="3" fill="#38BDF8" fill-opacity="0.9"/>
+    <rect x="108" y="70" width="16" height="13" rx="3" fill="#38BDF8" fill-opacity="0.9"/>
+    <rect x="130" y="70" width="16" height="13" rx="3" fill="#38BDF8" fill-opacity="0.9"/>
+    <rect x="152" y="70" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="174" y="70" width="16" height="13" rx="3" fill="#30363D"/>
+
+    <!-- Row 3 -->
+    <rect x="34" y="90" width="16" height="13" rx="3" fill="#30363D"/>
+    <rect x="56" y="90" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="78" y="90" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="108" y="90" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="130" y="90" width="16" height="13" rx="3" fill="#30363D"/>
+    <rect x="152" y="90" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+    <rect x="174" y="90" width="16" height="13" rx="3" fill="#161B22" stroke="#30363D"/>
+
+    <!-- Bottom Ticket Bar -->
+    <rect x="14" y="120" width="204" height="38" rx="7" fill="#161B22" stroke="#30363D" stroke-width="0.8"/>
+    <rect x="24" y="131" width="66" height="6" rx="3" fill="#C9D1D9" fill-opacity="0.75"/>
+    <rect x="24" y="142" width="44" height="4.5" rx="2" fill="#8B949E" fill-opacity="0.6"/>
+    <rect x="144" y="128" width="64" height="22" rx="5" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="0.9"/>
+    <text x="176" y="142" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="700" fill="#38BDF8">3 SEATS</text>
+  </g>
+</svg>
