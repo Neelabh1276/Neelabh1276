@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
+  <defs>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#111722"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <linearGradient id="hero-glass" x1="12" y1="12" x2="1188" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161B22" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#121822" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#161B22" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <radialGradient id="hero-light" cx="50%" cy="18%" r="65%" fx="50%" fy="18%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#58A6FF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hero-light-side" cx="85%" cy="80%" r="40%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="top-specular" x1="120" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="divider-line" x1="420" y1="0" x2="780" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#8B949E" fill-opacity="0.22"/>
+    </pattern>
+
+    <radialGradient id="dot-fade" cx="50%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="dot-mask">
+      <rect x="0" y="0" width="1200" height="240" fill="url(#dot-fade)"/>
+    </mask>
+
+    <clipPath id="hero-clip">
+      <rect x="4" y="4" width="1192" height="232" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="240" rx="18" fill="url(#hero-bg)"/>
+
+  <g clip-path="url(#hero-clip)">
+    <rect x="4" y="4" width="1192" height="232" fill="url(#hero-glass)"/>
+    <rect x="4" y="4" width="1192" height="232" fill="url(#dot-grid)" mask="url(#dot-mask)"/>
+    <rect x="4" y="4" width="1192" height="232" fill="url(#hero-light)"/>
+    <rect x="4" y="4" width="1192" height="232" fill="url(#hero-light-side)"/>
+
+    <!-- Subtle architectural horizon arcs -->
+    <circle cx="600" cy="390" r="340" stroke="#58A6FF" stroke-opacity="0.06" stroke-width="1"/>
+    <circle cx="600" cy="390" r="460" stroke="#30363D" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Top 1px specular edge highlight -->
+    <line x1="80" y1="5" x2="1120" y2="5" stroke="url(#top-specular)" stroke-width="1"/>
+  </g>
+
+  <rect x="4" y="4" width="1192" height="232" rx="16" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Typographic Hierarchy -->
+  <text x="600" y="88" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.1" fill="#F0F6FC">Neelabh Bhowmick</text>
+
+  <text x="600" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0.2" fill="#58A6FF">Student Developer  ·  Frontend UI/UX &amp; Full-Stack Web</text>
+
+  <rect x="420" y="144" width="360" height="1" fill="url(#divider-line)"/>
+
+  <text x="600" y="176" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#8B949E">Kolkata, West Bengal  ·  Building dark-mode interfaces, full-stack web apps &amp; AI-assisted workflows</text>
+</svg>
